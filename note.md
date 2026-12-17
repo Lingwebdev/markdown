@@ -10,7 +10,7 @@ vocabulary
 
 
 
-- [ ] Write the press release
+- [ ] Write 
 - [ ] Update the website
 - [ ] Contact the media
 
